@@ -6,24 +6,29 @@
   font-family: "Poppins", sans-serif;
 }
 
-/* Navbar Styling */
-
+/* Navbar Logo styling */
 h1 a {
   text-decoration: none;
   font-weight: 700;
-  font-size: 1.5em;
+  font-size: 1.7em;
   color: #1e90ff !important;
 }
 
+
+/* Universal navbar styling */
 .navbar {
-  padding: 1.5em 8%;
+  position: fixed;
+  width: 100%;
   background-color: white !important;
-  box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.25);
-  z-index: 1000;
+  padding: 1rem 8%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
 }
 
+
+/* navbar links styling */
 .navbar-nav {
   text-align: right;
+  gap: 10px;
 }
 
 .nav-link {
@@ -34,3 +39,78 @@ h1 a {
 .nav-link:hover {
   color: #1e90ff !important;
 }
+
+/* Hero Section Styling */
+.hero-section {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 0 8%;
+  background: linear-gradient(120deg, #e0f2fe, #ffffff);
+}
+
+/* Hero section content area styling */
+.hero-content {
+  animation: fadeLeft 1.2s ease;
+}
+
+@keyframes fadeLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  margin-bottom: 30px;
+  color: #64748b;
+}
+
+.hero-content button {
+  padding: 14px 30px;
+  background-color: dodgerblue;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.hero-content button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(30, 144, 255, 0.3);
+}
+
+/* Hero section image area styling */
+.hero-image img {
+  width: 100%;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
